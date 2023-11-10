@@ -78,4 +78,4 @@ In the `vims` list in the object representing the OpenStack server this fields n
 - `networks`: List with the names of the OpenStack networks that will be used by blueprints, at least one network is required.
 - `areas`: List of area id covered by this topology
 
-The `networks` list contain the details of the network listed in `vims[0].networks`.
+The `networks` list contain the details of the networks listed in `vims[0].networks`.
