@@ -3,6 +3,6 @@ After installing NFVCL with the instruction provided in this repository's `READM
 
 The current version of NFVCL can deploy the following blueprints:
 - [Kubernetes](Kubernetes-Blueprint)
-- [VyOS]()
+- [VyOS](VyOS-Blueprint)
 - [UERANSIM](UERANSIM-Blueprint)
 - [Free5GC](Free5GC-Blueprint)
