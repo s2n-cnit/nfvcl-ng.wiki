@@ -108,7 +108,7 @@ An example of VyOS's status after creation should result like this:
 ```
 ## Step 1 - setup NAT rules
 ### 1 to 1 NAT
-[[docs/img/nat_1-to1-schema.png]]
+[[docs/images/nat_1-to1-schema.png]]
 > API (PUT): *{{ base_url }}/nfvcl/v1/api/blue/VyOSBlue/{{ blue_id }}/1to1nat*
 - Body:
 ```json
