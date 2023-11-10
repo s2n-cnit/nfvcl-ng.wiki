@@ -5,7 +5,7 @@ In this page there is described how to deploy a Free5GC blueprint.
 > Check the requirements carefully
 
 
-- Having a K8s cluster that is **onboarded** on the NFVO (OSM). See [NFVCL-K8s onboarding](/NFVCL/usage/NFVCL-k8s-cluster-onboarding) for more information.
+- Having a K8s cluster that is **onboarded** on the NFVO (OSM). Check TODO for more info on adding an external cluster or [Kubernetes Blueprint](Kubernetes-Blueprint) to deploy a new cluster automatically onboarded by NFVCL.
 - Having a gNB running, it can be deployed through UERANSIM blueprint. See [UERANSIM Blueprint](UERANSIM-Blueprint) for more information.
 - Add collection 'pnf' in the NFVCL mongo database with the following content 
   ```
