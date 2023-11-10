@@ -1,4 +1,4 @@
-# Topology Creation
+# Topology creation
 The first step before creating blueprints with NFVCL is the creation of the OpenStack topology.
 With this step the OpenStack server will be registered in OSM and NFVCL.
 
@@ -75,9 +75,7 @@ In the `vims` list in the object representing the OpenStack server this fields n
 - `vim_tenant_name`: OpenStack Project name
 - `vim_user`: OpenStack user
 - `vim_password`: OpenStack user password
-
-The `vims[0].networks` list need to contain the names of the OpenStack networks that will be used by blueprints, at least one network is required.
-
-The `areas` field is a list of area id covered by this topology.
+- `networks`: List with the names of the OpenStack networks that will be used by blueprints, at least one network is required.
+- `areas`: List of area id covered by this topology
 
 The `networks` list contain the details of the network listed in `vims[0].networks`.
