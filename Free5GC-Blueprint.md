@@ -2,7 +2,7 @@
 In this page there is described how to deploy a Free5GC blueprint.
 
 ## Requirements
-> Check the requirements carefully
+> ⚠️ **Check the requirements carefully**
 
 
 - Having a K8s cluster that is **onboarded** on the NFVO (OSM). Check [Onboarding external K8S Cluster](Onboarding-external-K8S-Cluster) for more info on adding an external cluster or [Kubernetes Blueprint](Kubernetes-Blueprint) to deploy a new cluster automatically onboarded by NFVCL.
@@ -22,6 +22,14 @@ In this page there is described how to deploy a Free5GC blueprint.
 - Use kubectl to ensure that Metallb (or other load balancer) **have sufficient IPs** in the address pool to support Free5GC chart deployment (one IP for each pod deployed from the blueprint).
   ```
   kubectl get ipaddresspool -A
+  ```
+- Having onboarded the helm chart on OSM with the following POST on `http://NFVCL_IP:5002/helm_repo/`
+	```
+  {
+  "name": "free5gc",
+  "description": "free5gc 3.2.0",
+  "version": "3.2.0"
+	}
   ```
 
 ## Deployment
